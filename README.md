@@ -75,9 +75,7 @@ On documents with standard layouts, the VLM excelled at applying the complex his
 To rigorously evaluate transcription accuracy, this pipeline utilizes **Character Error Rate (CER)** and **Word Error Rate (WER)** based on the Levenshtein distance.
 
 **The Normalization Strategy (Critical for HTR):**
-Historical documents lack standardized punctuation. A 17th-century scribe might use a colon where a modern reader expects a comma, or break a word across a line with an equals sign (`=`) instead of a hyphen. 
-
-If evaluated raw, a model that perfectly transcribes the text but misses an archaic comma will be heavily penalized. To ensure the metrics grade the model's actual *paleographic text recognition*, a strict normalization function was applied. This function strips all punctuation, special characters, and newlines from *both* the Ground Truth and the Prediction prior to evaluation, ensuring a fair, mathematically rigorous comparison of the characters themselves.
+Historical documents often lack standardized punctuation. If evaluated raw, a model that perfectly transcribes the text but misses an archaic comma will be heavily penalized. To ensure the metrics grade the model's actual *paleographic text recognition*, a strict normalization function was applied. This function strips all punctuation, special characters, and newlines from *both* the Ground Truth and the Prediction prior to evaluation, ensuring a fair, mathematically rigorous comparison of the characters themselves.
 
 ---
 

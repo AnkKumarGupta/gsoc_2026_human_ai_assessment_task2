@@ -1,0 +1,30 @@
+Evaluating 5 handwritten test images...
+
+====================================================================================================
+Processing: Pleito entre el Marqués de Viana_page_1.jpg
+Ground Truth : en el pleito que v m tie ne visto entre el marques de viana y doña eluira pimentel su hermana como h...
+Gemini VLM   : neiseito que vm tir rito entre el marques de viana y dona elvira pimentel su germana como hija y her... | CER: 0.1457
+----------------------------------------------------------------------------------------------------
+Processing: ES.28079.AHN.INQUISICIÓN,1667,Exp.12 – 1640_page_1.jpg
+Ground Truth : en este santo off se han visto los papeles y decla raciones tocantes a ana de lezcano vezina de hern...
+Gemini VLM   : en ttesanro he se an visto los papeles y declara nunca tocantes a zinade le zeano herrera florna m y... | CER: 0.1824
+----------------------------------------------------------------------------------------------------
+Processing: AHPG-GPAH 1.1716,A.35 – 1744_page_1.jpg
+Ground Truth : informacion de filiacion hidalguia y limpieza de sangre unidad ante el señor alcalde de esta v de el...
+Gemini VLM   : informacion de filiacion hidalguia y amparo de viazar cunda ante el señor alcalde de esta villa y go... | CER: 0.1487
+----------------------------------------------------------------------------------------------------
+Processing: PT3279.146.342 – 1857_page_1.jpg
+Ground Truth : nmero 146 junio 9 de 1857 de copia en esta villa de lizarza nueve de junio de mil ocho cientos cincu...
+Gemini VLM   : en una villa de lizarga a nueve de junio de mil ocho cientos cincuenta y seis ante mi el escribano r... | CER: 0.1338
+----------------------------------------------------------------------------------------------------
+Processing: AHPG-GPAH AU61.2 – 1606_page_1.jpg
+Ground Truth : elena de aguirre vesina desta villa de oñate madre legitima de maria andres de arregui mi hija legit...
+Gemini VLM   : señora de aguirre vecina de la villa de oñate madre legitima de maria andres de arregui mi hija legi... | CER: 0.1530
+----------------------------------------------------------------------------------------------------
+
+All line-wise transcripts saved successfully to: /content/drive/MyDrive/gsoc_2026/output_transcriptions_handwritten
+
+FINAL VLM PIPELINE METRICS (HANDWRITTEN TEST)
+| Aggregated Result                  | Avg CER | Avg WER |
+|---------------------------------|---------|---------|
+| Gemini 2.5-Flash (CoT Prompting)| 0.1527  | 0.3469  |
